@@ -15,7 +15,7 @@ links:
     css_class: home-link
   - name: Paper
     url: "https://openreview.net/forum?id=XjyM9If1Tm#discussion"
-    css_class: home-link
+    css_class: paper-link
   - name: Code
     url: "https://github.com/nudt-sawlab/GeoXel"
     css_class: code-link
