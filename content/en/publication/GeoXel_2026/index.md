@@ -13,7 +13,9 @@ links:
   - name: Home
     url: "https://nudt-sawlab.github.io/GeoXel/"
     css_class: home-link
-
+  - name: Paper
+    url: "https://openreview.net/forum?id=XjyM9If1Tm#discussion"
+    css_class: home-link
   - name: Code
     url: "https://github.com/nudt-sawlab/GeoXel"
     css_class: code-link
