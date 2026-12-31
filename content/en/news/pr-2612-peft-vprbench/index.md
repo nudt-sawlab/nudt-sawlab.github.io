@@ -1,5 +1,5 @@
 ---
-title: "PEFT-VPRBench accepted by Pattern Recognition."
+title: "PEFT-VPRBench accepted by Pattern Recognition 2026."
 # Only the announcement month was supplied.
 date: 2026-12-01
 weight: 1
