@@ -1,5 +1,5 @@
 ---
-title: "PEFT-VPRBench 发表于 Pattern Recognition。"
+title: "PEFT-VPRBench 被 Pattern Recognition 录用。"
 # Only the announcement month was supplied.
 date: 2026-12-01
 weight: 1
