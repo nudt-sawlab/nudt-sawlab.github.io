@@ -1,0 +1,18 @@
+{{ $link_name := .name }}
+{{ $unavailable := "Not available yet" }}
+{{ if eq site.Language.Lang "zh" }}
+  {{ with index site.Data.zh_link_names.names .name }}{{ $link_name = . }}{{ end }}
+  {{ $unavailable = "暂未开放" }}
+{{ end }}
+{{ if or .disabled (not .url) }}
+  <button type="button"
+          class="btn btn-outline-secondary btn-page-header btn-sm paper-link-disabled"
+          disabled aria-disabled="true"
+          title="{{ $unavailable }}" aria-label="{{ $link_name }} — {{ $unavailable }}">
+    {{ $link_name | markdownify | emojify }}
+  </button>
+{{ else }}
+  <a class="btn btn-outline-primary btn-page-header btn-sm" href="{{ .url }}">
+    {{ $link_name | markdownify | emojify }}
+  </a>
+{{ end }}

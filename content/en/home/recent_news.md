@@ -26,7 +26,6 @@ content:
     publication_type: ""
     tag: ""
     year_from: 2025
-    year_to: 2026
   # Page order: descending (desc) or ascending (asc) date.
   order: desc
 

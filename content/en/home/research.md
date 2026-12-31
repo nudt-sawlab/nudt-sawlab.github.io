@@ -42,6 +42,42 @@ research_step_names:
 research_step_papers:
   step1:
 
+    - title: "Benchmarking different parameter-efficient fine-tuning methods for Visual Place Recognition"
+      authors_text: "Rouwan Wu, Jingbei Li, Yuxiang Liu, Yu Liu, Shen Yan, Maojun Zhang†"
+      journal: "Pattern Recognition 2026"
+      intro: "PEFT-VPRBench is a unified benchmark for parameter-efficient visual place recognition, evaluating seven fine-tuning methods across 11 ground-level and aerial datasets and demonstrating strong performance with reduced training data."
+      media_icon:
+        type: image
+        src: "publication/peft-vprbench_2026/teaser.webp"
+      links:
+        - name: Paper
+          url: "https://doi.org/10.1016/j.patcog.2026.114655"
+          css_class: paper-link
+        - name: Code
+          url: "https://github.com/RingoWRW/PEFT-VPRBench"
+          css_class: code-link
+          disabled: true
+
+    - title: "GeoXel 2: Arbitrary-View 6-DoF UAV Localization and Joint Dense Geographic Reconstruction via Ordinary Map Priors"
+      authors_text: "Rouwan Wu\\*, Xia Li\\*, Xiaoya Cheng, Xinyi Liu, Maojun Zhang, Yu Liu†, Shen Yan"
+      journal: "AAAI 2027"
+      intro: "GeoXel 2 is a unified feed-forward framework for arbitrary-view 6-DoF UAV localization and dense geographic reconstruction using ordinary map priors, evaluated on the new 8.2k-query Ordinary-Loc benchmark."
+      media_icon:
+        type: image
+        src: "publication/geoxel2_2027/teaser.webp"
+      links:
+        - name: Paper
+          url: ""
+          css_class: paper-link
+          disabled: true
+        - name: Code
+          url: "https://github.com/nudt-sawlab/Geoxel-2"
+          css_class: code-link
+          disabled: true
+        - name: Dataset
+          url: "https://huggingface.co/datasets/RingoWRW97/GeoXel_2"
+          css_class: code-link
+
     - title: "UAV-GeoLoc: A Large-vocabulary Dataset and Geometry-Transformed Method for UAV Geo-Localization"
       authors_text: "Rouwan Wu, Jiacheng Deng, Mingyu Mou, Xingyi He, Maojun Zhang, Yu Liu, Shen Yan†"
       media_icon:
@@ -435,6 +471,38 @@ research_step_papers:
         #   css_class: code-link
 
   step2:
+
+    - title: "GEAR: Geometric Evidence from Augmented Responses for Monocular Remote-Sensing Height Estimation"
+      authors_text: "Cheng Chen, Xi Chen, Shen Yan, Maojun Zhang†"
+      journal: "AAAI 2027"
+      intro: "Monocular remote-sensing height estimation benefits from transformed views, yet their aligned predictions mix complementary geometry with instability. We propose GEAR to infer pixel-wise reliability and select stronger height evidence."
+      media_icon:
+        type: image
+        src: "publication/gear_2027/teaser.webp"
+      links:
+        - name: Paper
+          url: "https://openreview.net/pdf?id=zRypZqStJE"
+          css_class: paper-link
+        - name: Code
+          url: "https://nudt-sawlab.github.io/GEAR/"
+          css_class: code-link
+          disabled: true
+
+    - title: "S2Height: Semantic-Structural Dual-Teacher Adaptation for Domain-Generalized Remote Sensing Height Estimation"
+      authors_text: "Xi Chen, Maojun Zhang, Yu Liu, Shen Yan†"
+      journal: "AAAI 2027"
+      intro: "S2Height estimates dense height maps from single orthophotos and generalizes to unseen domains without target-domain data. It distills semantic and structural knowledge into separate low-rank adaptation branches, then combines structure-guided feature refinement with implicit detail-enhanced decoding to preserve transferable semantics and recover fine-grained height geometry."
+      media_icon:
+        type: image
+        src: "publication/s2height_2027/teaser.webp"
+      links:
+        - name: Paper
+          url: "https://openreview.net/forum?id=D6o1pBg5gG"
+          css_class: paper-link
+        - name: Code
+          url: "https://nudt-sawlab.github.io/S2Height/"
+          css_class: code-link
+          disabled: true
 
     - title: "GeoXel: Geographic Per-pixel 3D Mapping from Aerial Video in the Wild"
       authors_text: "Zeyu Cui, Maojun Zhang, Shuaibang Peng, Shen Yan†, Yu Liu"

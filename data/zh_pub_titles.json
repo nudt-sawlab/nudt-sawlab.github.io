@@ -1,5 +1,9 @@
 {
   "intros": {
+    "Benchmarking different parameter-efficient fine-tuning methods for Visual Place Recognition": "PEFT-VPRBench 是面向参数高效视觉地点识别的统一基准，在 11 个地面与航拍数据集上评测七种微调方法，并展示了在减少训练数据的情况下仍可取得良好性能。",
+    "GEAR: Geometric Evidence from Augmented Responses for Monocular Remote-Sensing Height Estimation": "单目遥感高度估计可从变换后的视图中获益，但对齐后的预测同时包含互补几何信息与不稳定因素。GEAR 估计逐像素可靠性，从中选择更可靠的高度证据。",
+    "S2Height: Semantic-Structural Dual-Teacher Adaptation for Domain-Generalized Remote Sensing Height Estimation": "S2Height 从单张正射影像估计稠密高度图，无需目标域数据即可泛化到未见场景。该方法将语义与结构知识分别蒸馏至独立的低秩适配分支，并结合结构引导的特征精化与隐式细节增强解码，在保留可迁移语义的同时恢复精细的高度几何。",
+    "GeoXel 2: Arbitrary-View 6-DoF UAV Localization and Joint Dense Geographic Reconstruction via Ordinary Map Priors": "GeoXel 2 是一个统一的前馈框架，利用普通地图先验实现任意视角下的无人机六自由度定位与稠密地理重建，并在包含 8.2 千个查询的新基准 Ordinary-Loc 上进行评测。",
     "UAV-GeoLoc: A Large-vocabulary Dataset and Geometry-Transformed Method for UAV Geo-Localization": "World-UAV：面向无人机—卫星地理定位的多样、真实数据集；UAVPlace：一种变换不变的检索方法，可显著提升极端视角变化下的性能。",
     "AerialExtreMatch: A Benchmark for Extreme-View Image Matching and Localization": "AerialExtreMatch 是面向极端视角无人机—卫星图像匹配与定位的大规模基准，包含约 150 万对合成图像、32 级难度基准以及一个真实场景定位集。",
     "LoD-Loc v2: Aerial Visual Localization over Low Level-of-Detail City Models using Explicit Silhouette Alignment": "一种在低细节层次（LoD）城市模型上实现空中视觉定位的新方法。",

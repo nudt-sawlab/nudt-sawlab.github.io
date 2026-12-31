@@ -141,14 +141,7 @@
                     <i class="fas fa-angle-double-down" >&nbsp;</i> {{ if eq site.Language.Lang "zh" }}简介{{ else }}Intro{{ end }}
                   </a>
                     {{ range $idx, $item := . }}
-                      <a class="btn btn-outline-primary btn-page-header btn-sm"
-                         href="{{ $item.url }}">
-                          {{ $link_name := $item.name }}
-                          {{ if eq site.Language.Lang "zh" }}
-                            {{ with index site.Data.zh_link_names.names $item.name }}{{ $link_name = . }}{{ end }}
-                          {{ end }}
-                          {{ $link_name | markdownify | emojify }}
-                      </a>
+                      {{ partial "publication-link" $item }}
                     {{ end }}
                   {{ with $cite_resource }}
                   <a class="btn btn-outline-primary btn-page-header btn-sm"

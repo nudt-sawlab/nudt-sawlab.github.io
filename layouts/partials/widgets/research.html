@@ -1,5 +1,9 @@
 {{ $ := .root }}
 {{ $page := .page }}
+{{ $publication_pages := where site.RegularPages "Type" "publication" }}
+{{ if not $publication_pages }}
+  {{ $publication_pages = where site.Sites.Default.RegularPages "Type" "publication" }}
+{{ end }}
 
 <div class="col-12   home-research-section">
 
@@ -40,7 +44,7 @@
     <div class="research-step {{$step}} container {{ if ne $step_index 1 }} d-none {{ end }} "  >
       {{ $sorted_papers := slice }}
       {{ range $paper := $paper_items }}
-        {{ $matched_pages := where (where site.RegularPages "Type" "publication") "Params.title" $paper.title }}
+        {{ $matched_pages := where $publication_pages "Params.title" $paper.title }}
         {{ $sort_date := "0001-01-01" }}
         {{ $pub_page := false }}
         {{ with index ($matched_pages | first 1) 0 }}
@@ -142,10 +146,7 @@
                     <i class="fas fa-angle-double-down" >&nbsp;</i> {{ if eq site.Language.Lang "zh" }}简介{{ else }}Intro{{ end }}
                   </a>
                     {{ range $idx, $item := . }}
-                      <a class="btn btn-outline-primary btn-page-header btn-sm"
-                         href="{{ $item.url }}">
-                          {{ $item.name | markdownify | emojify }}
-                      </a>
+                      {{ partial "publication-link" $item }}
                     {{ end }}
                   {{ if or $cite_resource $cite_text }}
                   <a class="btn btn-outline-primary btn-page-header btn-sm"

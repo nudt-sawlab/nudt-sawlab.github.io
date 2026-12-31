@@ -744,6 +744,16 @@ html[lang^="zh"] .home-research-section .pub-title {
 /* 兜底：任何情况下都不产生横向滚动 */
 html, body { overflow-x: hidden; }
 
+/* Retain resource buttons until the paper or code is publicly available. */
+.paper-link-disabled:disabled {
+  color: #6b7280;
+  border-color: #9ca3af;
+  background: transparent;
+  opacity: .75;
+  cursor: not-allowed;
+  pointer-events: auto;
+}
+
 /* 修复：正文内图片缺宽度约束会撑破布局（主图 2600px） */
 .article-style img,
 .research-summary img,

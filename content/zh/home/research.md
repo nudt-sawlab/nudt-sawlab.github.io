@@ -42,6 +42,42 @@ research_step_names:
 research_step_papers:
   step1:
 
+    - title: "Benchmarking different parameter-efficient fine-tuning methods for Visual Place Recognition"
+      authors_text: "Rouwan Wu, Jingbei Li, Yuxiang Liu, Yu Liu, Shen Yan, Maojun Zhang†"
+      journal: "Pattern Recognition 2026"
+      intro: "PEFT-VPRBench 是面向参数高效视觉地点识别的统一基准，在 11 个地面与航拍数据集上评测七种微调方法，并展示了在减少训练数据的情况下仍可取得良好性能。"
+      media_icon:
+        type: image
+        src: "publication/peft-vprbench_2026/teaser.webp"
+      links:
+        - name: Paper
+          url: "https://doi.org/10.1016/j.patcog.2026.114655"
+          css_class: paper-link
+        - name: Code
+          url: "https://github.com/RingoWRW/PEFT-VPRBench"
+          css_class: code-link
+          disabled: true
+
+    - title: "GeoXel 2: Arbitrary-View 6-DoF UAV Localization and Joint Dense Geographic Reconstruction via Ordinary Map Priors"
+      authors_text: "Rouwan Wu\\*, Xia Li\\*, Xiaoya Cheng, Xinyi Liu, Maojun Zhang, Yu Liu†, Shen Yan"
+      journal: "AAAI 2027"
+      intro: "GeoXel 2 是一个统一的前馈框架，利用普通地图先验实现任意视角下的无人机六自由度定位与稠密地理重建，并在包含 8.2 千个查询的新基准 Ordinary-Loc 上进行评测。"
+      media_icon:
+        type: image
+        src: "publication/geoxel2_2027/teaser.webp"
+      links:
+        - name: Paper
+          url: ""
+          css_class: paper-link
+          disabled: true
+        - name: Code
+          url: "https://github.com/nudt-sawlab/Geoxel-2"
+          css_class: code-link
+          disabled: true
+        - name: Dataset
+          url: "https://huggingface.co/datasets/RingoWRW97/GeoXel_2"
+          css_class: code-link
+
     - title: "UAV-GeoLoc: A Large-vocabulary Dataset and Geometry-Transformed Method for UAV Geo-Localization"
       authors_text: "Rouwan Wu, Jiacheng Deng, Mingyu Mou, Xingyi He, Maojun Zhang, Yu Liu, Shen Yan†"
       media_icon:
@@ -435,6 +471,38 @@ research_step_papers:
         #   css_class: code-link
 
   step2:
+
+    - title: "GEAR: Geometric Evidence from Augmented Responses for Monocular Remote-Sensing Height Estimation"
+      authors_text: "Cheng Chen, Xi Chen, Shen Yan, Maojun Zhang†"
+      journal: "AAAI 2027"
+      intro: "单目遥感高度估计可从变换后的视图中获益，但对齐后的预测同时包含互补几何信息与不稳定因素。GEAR 估计逐像素可靠性，从中选择更可靠的高度证据。"
+      media_icon:
+        type: image
+        src: "publication/gear_2027/teaser.webp"
+      links:
+        - name: Paper
+          url: "https://openreview.net/pdf?id=zRypZqStJE"
+          css_class: paper-link
+        - name: Code
+          url: "https://nudt-sawlab.github.io/GEAR/"
+          css_class: code-link
+          disabled: true
+
+    - title: "S2Height: Semantic-Structural Dual-Teacher Adaptation for Domain-Generalized Remote Sensing Height Estimation"
+      authors_text: "Xi Chen, Maojun Zhang, Yu Liu, Shen Yan†"
+      journal: "AAAI 2027"
+      intro: "S2Height 从单张正射影像估计稠密高度图，无需目标域数据即可泛化到未见场景。该方法将语义与结构知识分别蒸馏至独立的低秩适配分支，并结合结构引导的特征精化与隐式细节增强解码，在保留可迁移语义的同时恢复精细的高度几何。"
+      media_icon:
+        type: image
+        src: "publication/s2height_2027/teaser.webp"
+      links:
+        - name: Paper
+          url: "https://openreview.net/forum?id=D6o1pBg5gG"
+          css_class: paper-link
+        - name: Code
+          url: "https://nudt-sawlab.github.io/S2Height/"
+          css_class: code-link
+          disabled: true
 
     - title: "GeoXel: Geographic Per-pixel 3D Mapping from Aerial Video in the Wild"
       authors_text: "Zeyu Cui, Maojun Zhang, Shuaibang Peng, Shen Yan†, Yu Liu"

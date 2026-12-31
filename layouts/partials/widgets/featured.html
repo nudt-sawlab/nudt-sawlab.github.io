@@ -42,6 +42,16 @@
 {{/* Sort */}}
 {{ $sort_by := "Date" }}
 {{ $query = sort $query $sort_by $items_sort }}
+{{ if eq $items_type "news" }}
+  {{/* Keep chronology, with an explicit order for announcements on the same date. */}}
+  {{ $ordered_news := slice }}
+  {{ range $query.GroupByDate "2006-01-02" $items_sort }}
+    {{ range .Pages.ByWeight }}
+      {{ $ordered_news = $ordered_news | append . }}
+    {{ end }}
+  {{ end }}
+  {{ $query = $ordered_news }}
+{{ end }}
 
 {{/* Limit */}}
 {{ $query = first $items_count $query }}
